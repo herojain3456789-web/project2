@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>❤️ Love Calculator ❤️</h1>
+        <p class="subtitle">Find out your true compatibility rating!</p>
+
+        <div class="input-grid">
+            <!-- User Section -->
+            <div class="card">
+                <h3>Your Details</h3>
+                <div class="input-group">
+                    <label for="userName">Your Name</label>
+                    <input type="text" id="userName" placeholder="Enter your name">
+                </div>
+                <div class="input-group">
+                    <label for="userDob">Your Date of Birth</label>
+                    <input type="date" id="userDob">
+                </div>
+            </div>
+
+            <!-- Lover Section -->
+            <div class="card">
+                <h3>Partner's Details</h3>
+                <div class="input-group">
+                    <label for="loverName">Partner's Name</label>
+                    <input type="text" id="loverName" placeholder="Enter partner's name">
+                </div>
+                <div class="input-group">
+                    <label for="loverDob">Partner's Date of Birth</label>
+                    <input type="date" id="loverDob">
+                </div>
+            </div>
+        </div>
+
+        <button id="calculateBtn" onclick="calculateLove()">Calculate Compatibility</button>
+
+        <!-- Result Box -->
+        <div id="resultBox" class="result-box hidden">
+            <h2 id="percentage">0%</h2>
+            <p id="message"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
